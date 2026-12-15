@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0344-reverse-string) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0234-palindrome-linked-list) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -164,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0075-sort-colors) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/KHUSHVINDER-9278/data-structure/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
